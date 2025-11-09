@@ -28,7 +28,7 @@ class NoCardsDialog extends StatelessWidget {
       insetPadding: Responsive.padding(context, horizontal: 24.0),
       child: Container(
         decoration: BoxDecoration(
-          color: AppColors.cardBackground,
+          color: AppColors.white,
           borderRadius: BorderRadius.circular(Responsive.spacing(context, 20)),
         ),
         padding: Responsive.padding(context, all: 24.0),
