@@ -369,10 +369,7 @@ class _SocialLoginButton extends StatelessWidget {
   final Widget icon;
   final VoidCallback onTap;
 
-  const _SocialLoginButton({
-    required this.icon,
-    required this.onTap,
-  });
+  const _SocialLoginButton({required this.icon, required this.onTap});
 
   @override
   Widget build(BuildContext context) {
@@ -396,7 +393,7 @@ class _SocialLoginButton extends StatelessWidget {
           borderRadius: BorderRadius.circular(
             Responsive.getResponsiveValue(
               context,
-              mobile: 28,
+              mobile: 12,
               tablet: 32,
               desktop: 36,
             ),

@@ -1,4 +1,4 @@
-package com.example.dating_assignment
+package com.dating.assignment
 
 import io.flutter.embedding.android.FlutterActivity
 

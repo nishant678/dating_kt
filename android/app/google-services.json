@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "734688850277",
+    "project_id": "datingassignment",
+    "storage_bucket": "datingassignment.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:734688850277:android:28c46616bff5837e17718c",
+        "android_client_info": {
+          "package_name": "com.dating.assignment"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAK9CAIn2rbYzKRsRrd7q6zJOyVjKVd0so"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
